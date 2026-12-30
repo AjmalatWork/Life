@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-preview
+test-results
+playwright-report
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*-adminsdk-*.json
+.firebase
+*-debug.log
+*.tsbuildinfo
